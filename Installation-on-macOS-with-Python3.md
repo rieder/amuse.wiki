@@ -1,6 +1,7 @@
 First, install the prerequisites. I use macports for this, but other methods may work just as well.
 ```bash
-sudo port install gcc7 python36 py36-virtualenv openmpi-gcc7 hdf5 gsl cmake gmp mpfr fftw-3 +gcc7
+sudo port install gcc7 openmpi-gcc7 hdf5 gsl cmake gmp mpfr fftw-3 +gcc7
+sudo port install python36 py36-virtualenv 
 ```
 
 Next, set the just installed compilers to be the default.
