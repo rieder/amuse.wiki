@@ -32,7 +32,7 @@ pip install numpy scipy matplotlib nose docutils mpi4py h5py
 
 Also, install any additional modules you might want to use, like Astropy:
 ```bash
-pip install astropy
+pip install astropy jupyter
 ```
 
 Now, go to your Amuse repository
