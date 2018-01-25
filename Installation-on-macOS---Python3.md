@@ -1,0 +1,52 @@
+First, install the prerequisites. I use macports for this, but other methods may work just as well.
+```bash
+sudo port install gcc7 python36 py36-virtualenv openmpi-gcc7 hdf5 gsl cmake gmp mpfr fftw-3 +gcc7
+```
+
+Next, set the just installed compilers to be the default.
+```bash
+sudo port select --set mpi openmpi-gcc7-fortran
+sudo port select --set gcc mp-gcc7
+sudo port select --set python3 python36
+```
+
+Then, make a virtual environment for Amuse.
+```bash
+virtualenv-3.6 Amuse-env
+```
+
+This virtual environment ensures you are using the correct modules, and isolates them from other system-installed packages.
+
+To activate the environment, use
+```bash
+. Amuse-env/bin/activate
+```
+
+From this point, your prompt will have 'Amuse-env ' in front of it, to indicate that you are using this virtual environment.
+
+Install the python modules required by Amuse:
+```bash
+pip install numpy scipy matplotlib nose docutils mpi4py h5py
+```
+
+Also, install any additional modules you might want to use, like Astropy:
+```bash
+pip install astropy
+```
+
+Now, go to your Amuse repository
+```bash
+cd $AMUSEDIR
+```
+
+Run configure to set the paths correctly
+```bash
+./configure
+```
+
+Finally, build Amuse
+```bash
+python setup.py install
+```
+
+Done!
