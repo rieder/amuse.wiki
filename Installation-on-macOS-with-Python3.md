@@ -13,7 +13,7 @@ sudo port select --set python3 python36
 
 Then, make a virtual environment for Amuse.
 ```bash
-virtualenv-3.6 Amuse-env
+python3 -m venv Amuse-env
 ```
 
 This virtual environment ensures you are using the correct modules, and isolates them from other system-installed packages.
