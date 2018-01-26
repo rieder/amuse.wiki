@@ -45,9 +45,9 @@ Run configure to set the paths correctly
 ./configure
 ```
 
-Finally, build Amuse
+Finally, install Amuse
 ```bash
-python setup.py install
+make install3
 ```
 
 Done!
