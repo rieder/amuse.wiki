@@ -51,10 +51,3 @@ python setup.py install
 ```
 
 Done!
-
-To test the installation, you can use
-```bash
-nosetests amuse
-```
-
-(currently, this gives several errors in my installation)
