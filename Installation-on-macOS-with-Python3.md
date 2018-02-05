@@ -1,4 +1,10 @@
-First, install the prerequisites. I use macports for this, but other methods may work just as well.
+First, install the prerequisites. 
+
+***
+
+On macOS:
+
+I use macports for this, but other methods may work just as well.
 ```bash
 sudo port install gcc7 openmpi-gcc7 hdf5 gsl cmake gmp mpfr fftw-3 +gcc7
 sudo port install python36 py36-virtualenv 
@@ -10,6 +16,7 @@ sudo port select --set mpi openmpi-gcc7-fortran
 sudo port select --set gcc mp-gcc7
 sudo port select --set python3 python36
 ```
+***
 
 Then, make a virtual environment for Amuse.
 ```bash
