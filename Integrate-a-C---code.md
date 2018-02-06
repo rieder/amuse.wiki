@@ -1,5 +1,3 @@
-# Integrate a C++ code
-
 In this tutorial we will create an AMUSE interface to a C++
 code. We will first define the legacy interface, then implement the 
 code and finally build an object oriented interface on top of the 
