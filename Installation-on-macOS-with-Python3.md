@@ -16,6 +16,13 @@ sudo port select --set mpi openmpi-gcc7-fortran
 sudo port select --set gcc mp-gcc7
 sudo port select --set python3 python36
 ```
+
+---
+
+With Anaconda:
+
+TBA
+
 ***
 
 Then, make a virtual environment for Amuse.
