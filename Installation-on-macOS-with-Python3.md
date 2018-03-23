@@ -19,6 +19,12 @@ sudo port select --set python3 python36
 
 ---
 
+On Ubuntu (17.10): (INCOMPLETE)
+
+sudo apt-get install python3 python3-dev python3-venv openmpi-bin
+
+---
+
 With Anaconda:
 
 TBA
