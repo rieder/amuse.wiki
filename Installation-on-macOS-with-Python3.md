@@ -62,11 +62,12 @@ cd $AMUSEDIR
 
 Run configure to set the paths correctly
 ```bash
-./configure
+./configure [--enable-cuda] [--enable-sapporo2]
 ```
 
 Finally, install Amuse
 ```bash
+[export DOWNLOAD_CODES=1]
 python setup.py install
 ```
 
