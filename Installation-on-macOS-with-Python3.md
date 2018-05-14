@@ -55,6 +55,12 @@ Also, install any additional modules you might want to use, like Astropy:
 pip install astropy jupyter
 ```
 
+Modules needed for some of the textbook examples:
+
+```bash
+pip install pandas seaborn
+```
+
 Now, go to your Amuse repository
 ```bash
 cd $AMUSEDIR
