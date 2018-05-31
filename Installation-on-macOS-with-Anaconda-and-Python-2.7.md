@@ -1,4 +1,4 @@
-This works only partially, since the Anaconda version of OpenMPI was built without support for Fortran. As a result, Fortran codes will fail to build.
+Note: not all codes build successfully with these instructions yet.
 
 Download miniconda from https://conda.io/miniconda.html and install it:
 
@@ -14,10 +14,10 @@ Then, install the AMUSE prerequisites:
 
 ```bash
 conda install gcc
-conda install mpi4py numpy h5py nose docutils \
+conda install numpy h5py nose docutils \
     matplotlib ipython jupyter cython gsl gmp mpfr
 
-conda install -c conda-forge fftw 
+conda install -c conda-forge mpi4py fftw
 ```
 
 Clone the AMUSE repository, configure, and install:
