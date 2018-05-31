@@ -1,3 +1,5 @@
+This works only partially, since the Anaconda version of OpenMPI was built without support for Fortran. As a result, Fortran codes will fail to build.
+
 Download miniconda from https://conda.io/miniconda.html and install it:
 
 ```bash
