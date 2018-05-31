@@ -24,5 +24,5 @@ Clone the AMUSE repository, configure, and install:
 git clone https://github.com/amusecode/amuse.git
 
 ./configure
-make framework
+make
 ```
