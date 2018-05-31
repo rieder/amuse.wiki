@@ -12,7 +12,8 @@ Then, install the AMUSE prerequisites:
 
 ```bash
 conda install gcc
-conda install mpi4py numpy h5py nose docutils matplotlib ipython jupyter cython gsl gmp mpfr
+conda install mpi4py numpy h5py nose docutils \
+    matplotlib ipython jupyter cython gsl gmp mpfr
 conda install numpy
 
 conda install -c conda-forge fftw 
