@@ -16,7 +16,8 @@ From this point, your prompt will have 'Amuse3 ' in front of it, to indicate tha
 
 Install the python modules required / recommended for use with Amuse:
 ```bash
-pip install numpy scipy matplotlib nose docutils mpi4py h5py astropy ipython jupyter pandas seaborn healpy cython
+pip install numpy scipy matplotlib nose docutils mpi4py h5py astropy \
+  ipython jupyter pandas seaborn healpy cython
 ```
 
 Next, change to the environment dir and download AMUSE:
