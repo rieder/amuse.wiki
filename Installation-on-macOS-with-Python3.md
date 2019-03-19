@@ -54,7 +54,7 @@ Now, go to your Amuse repository
 cd $AMUSEDIR
 ```
 
-Run configure to set the paths correctly
+If you need to enable Cuda and/or other special options, run configure (otherwise, skip this step)
 ```bash
 ./configure [--enable-cuda] [--enable-sapporo2]
 ```
