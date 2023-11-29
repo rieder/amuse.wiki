@@ -6,15 +6,15 @@ On macOS:
 
 I use macports for this, but other methods may work just as well.
 ```bash
-sudo port install gcc7 openmpi-gcc7 hdf5 gsl cmake gmp mpfr fftw-3 +gcc7
-sudo port install python36 py36-virtualenv 
+sudo port install gcc12 openmpi-gcc12 hdf5 gsl cmake gmp mpfr fftw-3 +gcc12
+sudo port install python311 py311-virtualenv 
 ```
 
 Next, set the just installed compilers to be the default.
 ```bash
-sudo port select --set mpi openmpi-gcc7-fortran
-sudo port select --set gcc mp-gcc7
-sudo port select --set python3 python36
+sudo port select --set mpi openmpi-gcc12-fortran
+sudo port select --set gcc mp-gcc12
+sudo port select --set python3 python311
 ```
 
 ***
@@ -54,14 +54,13 @@ Now, go to your Amuse repository
 cd $AMUSEDIR
 ```
 
-If you need to enable Cuda and/or other special options, run configure (otherwise, skip this step)
+Now run configure
 ```bash
 ./configure [--enable-cuda] [--enable-sapporo2]
 ```
 
 Finally, install Amuse
 ```bash
-[export DOWNLOAD_CODES=1]
 python setup.py install
 ```
 
